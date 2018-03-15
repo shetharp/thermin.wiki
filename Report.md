@@ -1,0 +1,44 @@
+# Part A. Writing to the Serial Monitor
+
+### A.1 (a) Based on the readings from the serial monitor, what is the range of the analog values being read?
+
+
+### A.1 (b) How many bits of resolution does the analog to digital converter (ADC) on the Arduino have(hint: where might you look to find this sort of thing)? How many are you using with the range of values you're seeing?
+
+
+# Part B. Voltage Varying Sensors
+
+## Problem 1. IR Distance Sensor
+
+### B.1 (a) Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the datasheet?
+
+
+## Problem 2. Accelerometer
+
+### B.2 (a) Include your accelerometer read-out code in your write-up.
+
+
+# Part C. Count/Time-Based Sensors
+
+
+## Problem 1. Rotary Encoder
+
+
+
+# Part D. Logging values to the EEPROM and reading them back
+
+## Problem 1. Design your logger
+
+### D.1 (a) Turn in a copy of your final state diagram.
+
+
+## Problem 2. Reading and writing values to the Arduino EEPROM
+
+### D.2 (a) How many byte-sized data samples can you store on the Atmega328? b. How would you get your analog data from the ADC to be byte-sized?
+
+
+## Problem 3. Reading and writing values to the Raspberry Pi
+
+## Problem 4. Create your data logger!
+
+### a. Use the lab camera or your own camera/cell phone to record and upload a short demo video of your logger in action.
