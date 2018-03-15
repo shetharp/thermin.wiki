@@ -10,7 +10,7 @@
 
 ## Problem 1. IR Distance Sensor
 
-##$# B.1 (a) Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the datasheet?
+#### B.1 (a) Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the datasheet?
 
 
 ## Problem 2. Accelerometer
