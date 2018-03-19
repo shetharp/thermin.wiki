@@ -10,6 +10,7 @@
 
 **We used the VL53L0X Distance Sensor** for this lab instead because that is what we had available to us during class. The sensor values goes down to about `35mm` when we are touching it and its accuracy drops off when we move our hand far enough to get values past `400mm`. It is unable to read values beyond about `450mm`.
 
+The IR Distance sensor produces an analog voltage and it interfaces with the Arduino through an analog pin. Its values would range from 0 to 5 volts. On the other hand, our VL53L0X Distance Sensor inferfaces with the Arduino through an I2C bus.
 
 ## Problem 2. Accelerometer
 
