@@ -9,5 +9,5 @@ After uploading the test code provided in the lab instructions and changing the 
 * Spinning the encoder clockwise increments the values
 * Spinning the encoder counter-clockwise decrements the values
 
-
+## Continue to [Part D](https://github.com/shetharp/idd-lab5/wiki/Part-D)
 
