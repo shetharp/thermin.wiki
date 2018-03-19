@@ -79,8 +79,9 @@ void loop() {
 }
 ```
 
+![Accelerometer](https://raw.githubusercontent.com/shetharp/idd-lab5/master/accelerometer.jpeg)
 
-
+#### [VIEW accelerometer video](https://drive.google.com/open?id=10tg_oJxTv73TCKQUEfO2WeLKgFJM6Als)
 
 # Part C. Count/Time-Based Sensors
 
