@@ -105,7 +105,9 @@ After uploading the test code provided in the lab instructions and changing the 
 
 ## Problem 2. Reading and writing values to the Arduino EEPROM
 
-#### D.2 (a) How many byte-sized data samples can you store on the Atmega328? b. How would you get your analog data from the ADC to be byte-sized?
+#### D.2 (a) How many byte-sized data samples can you store on the Atmega328? 
+
+#### D.2 (b) How would you get your analog data from the ADC to be byte-sized?
 
 
 ## Problem 3. Reading and writing values to the Raspberry Pi
