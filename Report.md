@@ -1,7 +1,7 @@
 # Part A. Writing to the Serial Monitor
 
 #### A.1 (a) Based on the readings from the serial monitor, what is the range of the analog values being read?
-We saw values in the range of `28 to 1023` in the serial monitor.
+We saw values in the range of `28` to `1023` in the serial monitor.
 
 
 
@@ -90,7 +90,7 @@ void loop() {
 ## Problem 1. Rotary Encoder
 
 After uploading the test code provided in the lab instructions and changing the pin numbers to 2 and 3, we observed the following:
-* The range of the encoder is from 0 to 16383
+* The range of the encoder is from `0` to `16383`
 * Spinning the encoder clockwise increments the values
 * Spinning the encoder counter-clockwise decrements the values
 
