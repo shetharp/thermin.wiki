@@ -101,7 +101,7 @@ After uploading the test code provided in the lab instructions and changing the 
 ## Problem 1. Design your logger
 
 #### D.1 (a) Turn in a copy of your final state diagram.
-
+![Finite State Diagram](https://raw.githubusercontent.com/shetharp/idd-lab5/master/finite-state-diagram.jpeg)
 
 ## Problem 2. Reading and writing values to the Arduino EEPROM
 
