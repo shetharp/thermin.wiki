@@ -72,3 +72,5 @@ void loop() {
   delay(100);
 }
 ```
+
+## Continue to [Part C](https://github.com/shetharp/idd-lab5/wiki/Part-C)
