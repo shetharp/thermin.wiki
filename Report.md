@@ -25,6 +25,11 @@ We saw values in the range of `28 to 1023` in the serial monitor.
 ## Problem 2. Accelerometer
 
 #### B.2 (a) Include your accelerometer read-out code in your write-up.
+
+![Accelerometer](https://raw.githubusercontent.com/shetharp/idd-lab5/master/accelerometer.jpeg)
+
+#### [VIEW accelerometer video](https://drive.google.com/open?id=10tg_oJxTv73TCKQUEfO2WeLKgFJM6Als)
+
 ```C
 // these constants describe the pins. They won't change:
 const int groundpin = 18;             // analog input pin 4 -- ground
@@ -78,10 +83,6 @@ void loop() {
   delay(100);
 }
 ```
-
-![Accelerometer](https://raw.githubusercontent.com/shetharp/idd-lab5/master/accelerometer.jpeg)
-
-#### [VIEW accelerometer video](https://drive.google.com/open?id=10tg_oJxTv73TCKQUEfO2WeLKgFJM6Als)
 
 # Part C. Count/Time-Based Sensors
 
