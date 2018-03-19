@@ -16,7 +16,7 @@ We saw values in the range of `28 to 1023` in the serial monitor.
 #### B.1 (a) Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the datasheet?
 
 ![Distance Sensor](https://raw.githubusercontent.com/shetharp/idd-lab5/master/distance%20sensor.jpeg)
-[VIEW Distance Sensor Video](https://drive.google.com/open?id=1xGjse_YFz6HCKlNxoRLk7Q85peniSrSu)
+#### [VIEW Distance Sensor Video](https://drive.google.com/open?id=1xGjse_YFz6HCKlNxoRLk7Q85peniSrSu)
 
 
 **We used the VL53L0X Distance Sensor** for this lab instead because that is what we had available to us during class. The sensor values goes down to about `35mm` when we are touching it and its accuracy drops off when we move our hand far enough to get values past `400mm`. It is unable to read values beyond about `450mm`.
