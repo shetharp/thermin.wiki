@@ -20,6 +20,6 @@ The ADC would return values in the range of `0` to `1024` which exceeds the capa
 
 #### D.4 (a) Use the lab camera or your own camera/cell phone to record and upload a short demo video of your logger in action.
 
-## View an [initial test](https://drive.google.com/open?id=1Vc6hv9LlYI0hJIT0Fj6IF6PjCCSPZKxW) of our Data Logger without the speaker.
+### View an [initial test](https://drive.google.com/open?id=1Vc6hv9LlYI0hJIT0Fj6IF6PjCCSPZKxW) of our Data Logger without the speaker.
 
-## [View our Data Logger play some music!!!](https://drive.google.com/open?id=1PMxKZGdmxjxOIYkK5i-5tOVhL51P0yat)
+### [View our Data Logger play some music!!!](https://drive.google.com/open?id=1PMxKZGdmxjxOIYkK5i-5tOVhL51P0yat)
