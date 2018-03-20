@@ -14,7 +14,12 @@ Because the EEPROM has 1024 bytes of memory storage, we can store up to 1,024 da
 The ADC would return values in the range of `0` to `1024` which exceeds the capacity for one byte (`2^8`). In order for us to store the ADC value, we would need to use the `map()` function to map the values from `0 - 1024` to `0 - 255`,
 
 ## Problem 3. Reading and writing values to the Raspberry Pi
+*We did not use the Raspberry Pi and instead used the EEPROM on the Arduino for storing our data.*
 
 ## Problem 4. Create your data logger!
 
 #### D.4 (a) Use the lab camera or your own camera/cell phone to record and upload a short demo video of your logger in action.
+
+## View an [initial test](https://drive.google.com/open?id=1Vc6hv9LlYI0hJIT0Fj6IF6PjCCSPZKxW) of our Data Logger without the speaker.
+
+## [View our Data Logger play some music!!!](https://drive.google.com/open?id=1PMxKZGdmxjxOIYkK5i-5tOVhL51P0yat)
