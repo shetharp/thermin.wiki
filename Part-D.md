@@ -23,3 +23,5 @@ The ADC would return values in the range of `0` to `1024` which exceeds the capa
 ### View an [initial test](https://drive.google.com/open?id=1Vc6hv9LlYI0hJIT0Fj6IF6PjCCSPZKxW) of our Data Logger without the speaker.
 
 ### [View our Data Logger play some music!!!](https://drive.google.com/open?id=1PMxKZGdmxjxOIYkK5i-5tOVhL51P0yat)
+
+#### [View our Source Code](https://github.com/shetharp/idd-lab5/blob/master/data-logger.ino) 
