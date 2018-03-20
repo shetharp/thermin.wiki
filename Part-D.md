@@ -8,9 +8,10 @@
 ## Problem 2. Reading and writing values to the Arduino EEPROM
 
 #### D.2 (a) How many byte-sized data samples can you store on the Atmega328? 
+Because the EEPROM has 1024 bytes of memory storage, we can store up to 1,024 data samples that are 1 byte each.
 
 #### D.2 (b) How would you get your analog data from the ADC to be byte-sized?
-
+The ADC would return values in the range of `0` to `1024` which exceeds the capacity for one byte (`2^8`). In order for us to store the ADC value, we would need to use the `map()` function to map the values from `0 - 1024` to `0 - 255`,
 
 ## Problem 3. Reading and writing values to the Raspberry Pi
 
