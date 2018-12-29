@@ -9,7 +9,7 @@ In this lab, we allow players to record up to 10 seconds of music by waving thei
 ## Problem 1. Design your logger
 
 #### D.1 (a) Turn in a copy of your final state diagram.
-![Finite State Diagram](https://raw.githubusercontent.com/shetharp/idd-lab5/master/finite-state-diagram.jpeg)
+![Finite State Diagram](https://github.com/shetharp/thermin/blob/master/finite-state-diagram.jpeg)
 
 ## Problem 2. Reading and writing values to the Arduino EEPROM
 
