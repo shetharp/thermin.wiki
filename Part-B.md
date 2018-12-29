@@ -4,7 +4,7 @@
 
 #### B.1 (a) Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the datasheet?
 
-![Distance Sensor](https://raw.githubusercontent.com/shetharp/idd-lab5/master/distance%20sensor.jpeg)
+![Distance Sensor](https://github.com/shetharp/thermin/blob/master/distance%20sensor.jpeg)
 #### [VIEW Distance Sensor Video](https://drive.google.com/open?id=1xGjse_YFz6HCKlNxoRLk7Q85peniSrSu)
 
 
@@ -16,7 +16,7 @@ The IR Distance sensor produces an analog voltage and it interfaces with the Ard
 
 #### B.2 (a) Include your accelerometer read-out code in your write-up.
 
-![Accelerometer](https://raw.githubusercontent.com/shetharp/idd-lab5/master/accelerometer.jpeg)
+![Accelerometer](https://github.com/shetharp/thermin/blob/master/accelerometer.jpeg)
 
 #### [VIEW accelerometer video](https://drive.google.com/open?id=10tg_oJxTv73TCKQUEfO2WeLKgFJM6Als)
 
